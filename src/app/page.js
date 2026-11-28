@@ -56,7 +56,7 @@ export default function Home() {
           <p className={styles.profile_blurb}>
             I&apos;m someone who loves translating problems into solutions by
             combining intuitive, user-friendly interfaces with clean,
-            maintainable code. I&apos;m Currently focussed on building
+            maintainable code. I&apos;m currently focused on building
             functional and performant web apps from the ground up, and am hoping to find a good fit in a professional development role. I&apos;m mostly working solo, but
             enjoy developing as part of a team!
           </p>
